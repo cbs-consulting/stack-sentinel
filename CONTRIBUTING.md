@@ -47,8 +47,8 @@ of `main` and the pull requests queued ahead of it, and merges it when the
 checks pass there too. You don't have to update your branch with `main`
 first.
 
-Dependabot's minor and patch updates are approved and queued automatically
-once their checks pass; major updates wait for a maintainer.
+A maintainer adds Dependabot's updates to the merge queue once their checks
+pass. Nothing merges on its own.
 
 The maintainer's own pull requests are approved by a workflow, so they can
 enter the queue without a second person. Everyone else's need a review.
