@@ -4,7 +4,8 @@ Thank you for helping to improve `@cbs-consulting/stack-sentinel`. This guide
 explains how to propose a change. The [Contributing](README.md#contributing)
 section of the README explains how to add a check and how the tests work, and
 [docs/DECISIONS.md](docs/DECISIONS.md) explains why the tool works the way it
-does.
+does. [AGENTS.md](AGENTS.md) sums up the layout and the rules that tests and CI
+enforce, for people and coding agents alike.
 
 By taking part in this project you agree to follow our
 [Code of Conduct](CODE_OF_CONDUCT.md). To report a security problem, follow the
